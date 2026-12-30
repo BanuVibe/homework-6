@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { ChefHat } from 'lucide-react'
 import { DishForm } from './DishForm'
 import { DishList } from './DishList'
+import { DishTotal } from './DishTotal'
 
 export type Dish = { id: number; title: string; minutes: number }
 
@@ -55,6 +56,7 @@ export function App() {
       </section>}
       {status === 'ready' && <DishList dishes={visible} total={dishes.length}
         query={query} onQuery={setQuery} quickFirst={quickFirst} onSort={setQuickFirst} />}
+      {status === 'ready' && dishes.length > 0 && <DishTotal dishes={dishes} />}
     </main>
   </>
 }
