@@ -25,7 +25,7 @@ export function DishList({ dishes, total, query, onQuery, quickFirst, onSort }: 
         <option value="quick">Сначала быстрые</option>
       </select>
     </div>
-    {total === 0 && <p>Список блюд пуст.</p>}
+    {total === 0 && <p>Как называется блюдо и что желаете.</p>}
     {total > 0 && dishes.length === 0 && <p>Нет совпадений.</p>}
     <ul>{dishes.map(dish =>
       <li key={dish.id}>
