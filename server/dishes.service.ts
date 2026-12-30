@@ -1,4 +1,4 @@
-import { BadRequestException, Injectable } from '@nestjs/common'
+import { BadRequestException, ConflictException, Injectable } from '@nestjs/common'
 
 type Dish = { id: number; title: string; minutes: number }
 
@@ -20,6 +20,10 @@ export class DishesService {
     }
     if (typeof minutes !== 'number' || !Number.isInteger(minutes) || minutes < 1 || minutes > 1440) {
       throw new BadRequestException('Введите целое число минут от 1 до 1440')
+    }
+    const name = title.trim().toLowerCase()
+    if (this.dishes.some(dish => dish.title.toLowerCase() === name)) {
+      throw new ConflictException('Такое блюдо уже есть в списке')
     }
     const dish = { id: this.nextId++, title: title.trim(), minutes }
     this.dishes.push(dish)

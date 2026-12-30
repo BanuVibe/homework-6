@@ -25,8 +25,11 @@ export function DishForm({ onAdd, disabled }: Props) {
       await onAdd(title.trim(), time)
       setTitle('')
       setMinutes('')
-    } catch {
-      setError('Не удалось добавить блюдо. Повторите попытку.')
+    } catch (reason) {
+      const isDuplicate = reason instanceof Error && reason.message === 'HTTP 409'
+      setError(isDuplicate
+        ? 'Такое блюдо уже есть в списке'
+        : 'Не удалось добавить блюдо. Повторите попытку.')
     } finally {
       setSaving(false)
     }
