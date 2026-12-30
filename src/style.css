@@ -1,0 +1,43 @@
+* { box-sizing: border-box }
+body { background: #fffaf0; color: #41251c; margin: auto; max-width: 1080px; padding: 30px 5% 48px; font: 16px "Segoe UI", sans-serif }
+header { background: #ffd9b8 url('/plate.svg') right center / auto 100% no-repeat; border-radius: 24px; padding: 36px 4%; margin-bottom: 22px }
+header div, button, h2, .controls, li, small, .search { display: flex; align-items: center; gap: 9px }
+header div { font-weight: 650; color: #92321c }
+h1 { font: bold clamp(32px,4.6vw,54px) Georgia; margin: 14px 0 0; letter-spacing: -.045em }
+form { padding: 22px 24px; background: #fff; border: 1px solid #eddfd0; border-radius: 18px }
+fieldset { display: grid; align-items: end; grid-template-columns: 2fr 1fr auto; gap: 16px; padding: 0; margin: 0; border: none; min-width: 0 }
+label { font-weight: 600; font-size: 15px; min-width: 0 }
+input, select, button { width: 100%; height: 46px; font: 16px "Segoe UI", sans-serif; color: inherit; border: 1px solid #dbcbbb; border-radius: 11px; background: white; padding: 0 14px; min-width: 0 }
+label input { margin-top: 8px }
+button { color: #fff; background: #b83b1a; border: none; cursor: pointer; padding: 0 26px; font-weight: 650; justify-content: center }
+button:disabled { opacity: .6 }
+button:hover { background: #932e15 }
+:focus-visible { outline: 2px solid #aa4b22; outline-offset: 2px }
+h2 { font: bold 28px Georgia; margin: 29px 0 16px }
+span { font: bold 15px "Segoe UI", sans-serif; padding: 4px 11px; background: #ffe1c7; color: #95391d; border-radius: 18px }
+.controls { gap: 14px }
+.search { flex: 1; position: relative; min-width: 0 }
+.search svg { position: absolute; left: 14px; color: #826f63 }
+.search input { padding-left: 43px }
+select { width: auto }
+ul { margin: 12px 0 0; padding: 0 }
+li { padding: 17px 6px; border-bottom: 1px solid #eddfd0; gap: 14px }
+li > svg { color: #b74824; flex: none }
+strong { font-size: 18px; overflow-wrap: anywhere }
+small { margin-left: auto; flex: none; background: #e7edd9; color: #375331; font-size: 15px; padding: 7px 13px; border-radius: 24px }
+p { padding: 22px; line-height: 1.6; background: #f6efdf; border-radius: 14px }
+[role=alert] { margin-top: 14px; color: #ac3117 }
+@media(max-width:950px) {
+  header { background-size: 40% auto; padding: 26px 4% }
+  h1 { max-width: 63% }
+}
+@media(max-width:680px) {
+  body { padding-top: 16px }
+  header { padding: 18px; background-position: right bottom; background-size: 48% auto }
+  h1 { font-size: 31px; max-width: 55% }
+  form { padding: 16px }
+  fieldset { grid-template-columns: 1fr }
+  .controls { display: grid; grid-template-columns: 1fr }
+  select { width: 100% }
+  li { gap: 8px; padding-inline: 0 }
+}

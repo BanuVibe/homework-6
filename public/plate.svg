@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210">
+<defs>
+ <g id="leaf"><path fill="#497940" d="M0 0Q-22-13-4-45Q25-29 0 0Z"/><path d="M0 0L-4-33" stroke="#284d37" stroke-width="2"/></g>
+ <g id="tom"><circle r="22" fill="#cd3e2a"/><circle r="18" fill="#fa7755"/><path fill="#ffdf88" d="M-11-9L-2-5-8-1ZM8-12L11-2 3-4ZM-4 12L-1 3 5 10Z"/></g>
+</defs>
+<path fill="#ffb18c" d="M190 0H400V210H0Q174 155 190 0Z"/>
+<g transform="translate(218 118) rotate(18)">
+ <circle r="129" fill="#ac4d37" opacity=".28" cy="8"/>
+ <circle r="129" fill="#fff9dc"/>
+ <circle r="117" stroke="#47638c" stroke-width="4" stroke-dasharray="2 9" fill="none"/>
+ <circle r="102" fill="#f1e6c8" stroke="#47638c" stroke-width="2"/>
+ <path d="M-74-43Q-48-94 13-78T86-11Q95 44 42 74T-56 59Q-101 22-74-43" fill="#d78928"/>
+ <g fill="none" stroke="#ffcc55" stroke-width="7" stroke-linecap="round">
+  <path d="M-67 38Q-115-55 1-41T34 52T-46-5T69-41"/>
+  <path d="M-54-49Q-15-83 47-46T39 65T-52 29T25-29T-29 48"/>
+  <path d="M22-64Q-56-88-59-1T43 27T-5-19T16 68"/>
+ </g>
+ <use href="#tom" x="-56" y="-21"/><use href="#tom" x="56" y="14"/><use href="#tom" x="-15" y="57"/>
+ <use href="#leaf" transform="translate(7 -1) rotate(47)"/><use href="#leaf" transform="translate(7 -1) rotate(-42)"/><use href="#leaf" transform="translate(7 -1) rotate(160)"/>
+ <use href="#leaf" transform="translate(-57 42) rotate(-70)"/><use href="#leaf" transform="translate(42 -47) rotate(60)"/>
+</g>
+<g fill="none" stroke="#73372b" stroke-width="7" stroke-linecap="round" transform="translate(43 22) rotate(12)">
+ <path d="M0 0V41Q15 66 30 41V0M15 0V165"/>
+</g>
+<use href="#leaf" transform="translate(357 61) rotate(25)"/><use href="#leaf" transform="translate(357 61) rotate(92)"/>
+<use href="#tom" x="374" y="155"/>
+</svg>
